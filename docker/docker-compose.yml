@@ -1,0 +1,9 @@
+services:
+  mongodb:
+    # MongoDB 8+ is incompatible with Docker kernels 6.19 through 7.0.13.
+    image: mongo:7.0
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=123
